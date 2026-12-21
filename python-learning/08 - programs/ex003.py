@@ -1,13 +1,22 @@
 print('LISTA DE COMPRAS')
 
 compras = []
-i = 5
+i = 0
 nprodutos = 0
-for i in range(1, i + 1):
+
+while True:
+    i += 1
     enter = str(input(f'Adicione o {i}° produto: '))
+
+    if enter == 'fim':
+        break
+
     compras.append(enter)
 
+
+print('=' * 5, 'LISTA DE COMPRAS', '=' * 5)
 for i in range(len(compras)):
+
     print(compras[i])
     nprodutos += 1
 
